@@ -1,0 +1,121 @@
+Year,Month,Location,StructureType,MeasureType,Units
+2024,12,Airdrie CY,Single,Starts (cumulative),806
+2024,12,Airdrie CY,Single,Completions (cumulative),724
+2024,12,Airdrie CY,Single,UnderConstruction (December),431
+2024,12,Airdrie CY,Semi,Starts (cumulative),180
+2024,12,Airdrie CY,Semi,Completions (cumulative),142
+2024,12,Airdrie CY,Semi,UnderConstruction (December),124
+2024,12,Airdrie CY,Row,Starts (cumulative),461
+2024,12,Airdrie CY,Row,Completions (cumulative),439
+2024,12,Airdrie CY,Row,UnderConstruction (December),377
+2024,12,Airdrie CY,Apt,Starts (cumulative),118
+2024,12,Airdrie CY,Apt,Completions (cumulative),161
+2024,12,Airdrie CY,Apt,UnderConstruction (December),224
+2024,12,Beiseker VL,Single,Starts (cumulative),0
+2024,12,Beiseker VL,Single,Completions (cumulative),0
+2024,12,Beiseker VL,Single,UnderConstruction (December),0
+2024,12,Beiseker VL,Semi,Starts (cumulative),0
+2024,12,Beiseker VL,Semi,Completions (cumulative),0
+2024,12,Beiseker VL,Semi,UnderConstruction (December),0
+2024,12,Beiseker VL,Row,Starts (cumulative),0
+2024,12,Beiseker VL,Row,Completions (cumulative),0
+2024,12,Beiseker VL,Row,UnderConstruction (December),0
+2024,12,Beiseker VL,Apt,Starts (cumulative),0
+2024,12,Beiseker VL,Apt,Completions (cumulative),0
+2024,12,Beiseker VL,Apt,UnderConstruction (December),0
+2024,12,Calgary CY,Single,Starts (cumulative),"5,179"
+2024,12,Calgary CY,Single,Completions (cumulative),"5,009"
+2024,12,Calgary CY,Single,UnderConstruction (December),"3,510"
+2024,12,Calgary CY,Semi,Starts (cumulative),"1,746"
+2024,12,Calgary CY,Semi,Completions (cumulative),"1,434"
+2024,12,Calgary CY,Semi,UnderConstruction (December),"1,282"
+2024,12,Calgary CY,Row,Starts (cumulative),"2,560"
+2024,12,Calgary CY,Row,Completions (cumulative),"2,433"
+2024,12,Calgary CY,Row,UnderConstruction (December),"2,080"
+2024,12,Calgary CY,Apt,Starts (cumulative),"10,680"
+2024,12,Calgary CY,Apt,Completions (cumulative),"12,208"
+2024,12,Calgary CY,Apt,UnderConstruction (December),"13,344"
+2024,12,Chestermere CY,Single,Starts (cumulative),259
+2024,12,Chestermere CY,Single,Completions (cumulative),289
+2024,12,Chestermere CY,Single,UnderConstruction (December),165
+2024,12,Chestermere CY,Semi,Starts (cumulative),246
+2024,12,Chestermere CY,Semi,Completions (cumulative),240
+2024,12,Chestermere CY,Semi,UnderConstruction (December),128
+2024,12,Chestermere CY,Row,Starts (cumulative),191
+2024,12,Chestermere CY,Row,Completions (cumulative),282
+2024,12,Chestermere CY,Row,UnderConstruction (December),92
+2024,12,Chestermere CY,Apt,Starts (cumulative),483
+2024,12,Chestermere CY,Apt,Completions (cumulative),327
+2024,12,Chestermere CY,Apt,UnderConstruction (December),306
+2024,12,Cochrane T,Single,Starts (cumulative),327
+2024,12,Cochrane T,Single,Completions (cumulative),226
+2024,12,Cochrane T,Single,UnderConstruction (December),278
+2024,12,Cochrane T,Semi,Starts (cumulative),72
+2024,12,Cochrane T,Semi,Completions (cumulative),136
+2024,12,Cochrane T,Semi,UnderConstruction (December),52
+2024,12,Cochrane T,Row,Starts (cumulative),266
+2024,12,Cochrane T,Row,Completions (cumulative),58
+2024,12,Cochrane T,Row,UnderConstruction (December),246
+2024,12,Cochrane T,Apt,Starts (cumulative),217
+2024,12,Cochrane T,Apt,Completions (cumulative),227
+2024,12,Cochrane T,Apt,UnderConstruction (December),2
+2024,12,Crossfield T,Single,Starts (cumulative),50
+2024,12,Crossfield T,Single,Completions (cumulative),40
+2024,12,Crossfield T,Single,UnderConstruction (December),40
+2024,12,Crossfield T,Semi,Starts (cumulative),4
+2024,12,Crossfield T,Semi,Completions (cumulative),0
+2024,12,Crossfield T,Semi,UnderConstruction (December),4
+2024,12,Crossfield T,Row,Starts (cumulative),8
+2024,12,Crossfield T,Row,Completions (cumulative),5
+2024,12,Crossfield T,Row,UnderConstruction (December),8
+2024,12,Crossfield T,Apt,Starts (cumulative),0
+2024,12,Crossfield T,Apt,Completions (cumulative),0
+2024,12,Crossfield T,Apt,UnderConstruction (December),0
+2024,12,First Nations,Single,Starts (cumulative),0
+2024,12,First Nations,Single,Completions (cumulative),0
+2024,12,First Nations,Single,UnderConstruction (December),0
+2024,12,First Nations,Semi,Starts (cumulative),0
+2024,12,First Nations,Semi,Completions (cumulative),0
+2024,12,First Nations,Semi,UnderConstruction (December),0
+2024,12,First Nations,Row,Starts (cumulative),0
+2024,12,First Nations,Row,Completions (cumulative),0
+2024,12,First Nations,Row,UnderConstruction (December),0
+2024,12,First Nations,Apt,Starts (cumulative),0
+2024,12,First Nations,Apt,Completions (cumulative),0
+2024,12,First Nations,Apt,UnderConstruction (December),0
+2024,12,Irricana T,Single,Starts (cumulative),1
+2024,12,Irricana T,Single,Completions (cumulative),1
+2024,12,Irricana T,Single,UnderConstruction (December),0
+2024,12,Irricana T,Semi,Starts (cumulative),4
+2024,12,Irricana T,Semi,Completions (cumulative),2
+2024,12,Irricana T,Semi,UnderConstruction (December),4
+2024,12,Irricana T,Row,Starts (cumulative),0
+2024,12,Irricana T,Row,Completions (cumulative),0
+2024,12,Irricana T,Row,UnderConstruction (December),0
+2024,12,Irricana T,Apt,Starts (cumulative),0
+2024,12,Irricana T,Apt,Completions (cumulative),0
+2024,12,Irricana T,Apt,UnderConstruction (December),0
+2024,12,Rocky View County MD,Single,Starts (cumulative),478
+2024,12,Rocky View County MD,Single,Completions (cumulative),335
+2024,12,Rocky View County MD,Single,UnderConstruction (December),416
+2024,12,Rocky View County MD,Semi,Starts (cumulative),0
+2024,12,Rocky View County MD,Semi,Completions (cumulative),10
+2024,12,Rocky View County MD,Semi,UnderConstruction (December),0
+2024,12,Rocky View County MD,Row,Starts (cumulative),26
+2024,12,Rocky View County MD,Row,Completions (cumulative),4
+2024,12,Rocky View County MD,Row,UnderConstruction (December),37
+2024,12,Rocky View County MD,Apt,Starts (cumulative),7
+2024,12,Rocky View County MD,Apt,Completions (cumulative),0
+2024,12,Rocky View County MD,Apt,UnderConstruction (December),7
+2024,12,Calgary CMA,Single,Starts (cumulative),"7,100"
+2024,12,Calgary CMA,Single,Completions (cumulative),"6,624"
+2024,12,Calgary CMA,Single,UnderConstruction (December),"4,840"
+2024,12,Calgary CMA,Semi,Starts (cumulative),"2,252"
+2024,12,Calgary CMA,Semi,Completions (cumulative),"1,964"
+2024,12,Calgary CMA,Semi,UnderConstruction (December),"1,594"
+2024,12,Calgary CMA,Row,Starts (cumulative),"3,512"
+2024,12,Calgary CMA,Row,Completions (cumulative),"3,221"
+2024,12,Calgary CMA,Row,UnderConstruction (December),"2,840"
+2024,12,Calgary CMA,Apt,Starts (cumulative),"11,505"
+2024,12,Calgary CMA,Apt,Completions (cumulative),"12,923"
+2024,12,Calgary CMA,Apt,UnderConstruction (December),"13,883"
